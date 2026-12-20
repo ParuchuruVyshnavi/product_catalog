@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse products, filter categories and manage your shopping cart.">
+    <title>ShopEase | Product Catalogue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo">ShopEase<span>.</span></a>
+
+            <a href="#cart-section" class="cart-link">
+                🛒 Cart <span id="cart-count">0</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Discover Your Favorites</h1>
+            <p>Explore our collection of amazing products.</p>
+        </section>
+
+        <!-- Search and Filters -->
+        <section class="filter-section">
+
+            <label for="search-input">Search Products</label>
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search by product name..."
+            >
+
+            <div class="filter-controls">
+
+                <div>
+                    <label for="category-filter">Category</label>
+                    <select id="category-filter">
+                        <option value="all">All Categories</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="sort-filter">Sort By</label>
+                    <select id="sort-filter">
+                        <option value="default">Default</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                        <option value="rating">Highest Rating</option>
+                    </select>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section class="products-section">
+            <h2>Our Products</h2>
+
+            <p id="product-count" aria-live="polite"></p>
+
+            <div id="products-container" class="products-grid">
+                <p>Loading products...</p>
+            </div>
+
+            <p id="no-products" hidden>
+                No products found. Try another search or category.
+            </p>
+        </section>
+
+        <!-- Shopping Cart -->
+        <section id="cart-section" class="cart-section">
+
+            <h2>🛒 Shopping Cart</h2>
+
+            <div id="cart-items">
+                <p>Your cart is empty.</p>
+            </div>
+
+            <div class="cart-total">
+                <h3>Total: ₹<span id="cart-total">0</span></h3>
+            </div>
+
+            <button type="button" id="clear-cart" class="clear-btn">
+                Clear Cart
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ShopEase. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
